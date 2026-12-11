@@ -2,6 +2,8 @@
 
 Smart laptop power management tool for Windows. The first feature is **charge by deadline**: keep a normal battery cap while plugged in, then charge toward a requested target shortly before a chosen departure time.
 
+<img width="465.5" height="350" alt="image" src="https://github.com/user-attachments/assets/30444299-4c20-44ec-b876-f507541d08d5" />
+
 Spory works on any Windows laptop and picks the best available way to control charging:
 
 | Backend | When | How |
